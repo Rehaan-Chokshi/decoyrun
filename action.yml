@@ -1,5 +1,9 @@
 name: decoyrun
 description: Run an install command among decoy credentials and fail if it touches them
+author: Abhinav Tiwary
+branding:
+  icon: shield
+  color: orange
 inputs:
   run:
     description: Command to test, for example "npm ci"
