@@ -1,0 +1,39 @@
+name: decoyrun
+description: Run an install command among decoy credentials and fail if it touches them
+inputs:
+  run:
+    description: Command to test, for example "npm ci"
+    required: true
+  allow-hosts:
+    description: Space-separated host patterns. When set, contacting any other host is a finding.
+    default: ""
+runs:
+  using: composite
+  steps:
+    - name: Install bubblewrap and strace
+      shell: bash
+      run: |
+        sudo apt-get update -qq
+        sudo apt-get install -y -qq bubblewrap strace
+        # Ubuntu 24.04 blocks unprivileged user namespaces, which bubblewrap needs.
+        if [ -e /proc/sys/kernel/apparmor_restrict_unprivileged_userns ]; then
+          sudo sysctl -q kernel.apparmor_restrict_unprivileged_userns=0
+        fi
+    - name: Run the command among decoys
+      shell: bash
+      env:
+        DECOYRUN_COMMAND: ${{ inputs.run }}
+        DECOYRUN_HOSTS: ${{ inputs.allow-hosts }}
+        PYTHONPATH: ${{ github.action_path }}/src
+      run: |
+        set -f
+        options=()
+        for host in $DECOYRUN_HOSTS; do options+=(--allow-host "$host"); done
+        code=0
+        python3 -m decoyrun "${options[@]}" --format markdown --output "$RUNNER_TEMP/decoyrun.md" \
+          -- bash -c "$DECOYRUN_COMMAND" || code=$?
+        if [ -e "$RUNNER_TEMP/decoyrun.md" ]; then
+          cat "$RUNNER_TEMP/decoyrun.md"
+          cat "$RUNNER_TEMP/decoyrun.md" >> "$GITHUB_STEP_SUMMARY"
+        fi
+        exit "$code"
