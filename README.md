@@ -39,7 +39,7 @@ Exit codes: `0` nothing found, `1` findings, `2` decoyrun failed, `3` the comman
 ## In GitHub Actions
 
 ```yaml
-- uses: Saber386/decoyrun@main
+- uses: Saber386/decoyrun@v0.1.0
   with:
     run: npm ci
     allow-hosts: registry.npmjs.org
@@ -47,6 +47,12 @@ Exit codes: `0` nothing found, `1` findings, `2` decoyrun failed, `3` the comman
 
 The job fails if a decoy is touched, or if any host outside the list is contacted. The report
 appears in the job summary.
+
+- Linux runners only (tested on Ubuntu 24.04).
+- The install is tested in a temporary copy. Keep your normal `npm ci` step after it.
+- bubblewrap needs unprivileged user namespaces, so the action turns off Ubuntu's AppArmor
+  restriction on them for the rest of the job.
+- A tag can be moved. For the strictest setup, pin the full commit hash instead of `v0.1.0`.
 
 ## How it works
 
