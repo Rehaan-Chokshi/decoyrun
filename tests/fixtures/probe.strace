@@ -1,0 +1,193 @@
+46906 1798632235.062352 openat(3</proc>, "self", O_RDONLY|O_PATH) = 5</proc/46906>
+46906 1798632235.062486 openat(5</proc/46906>, "uid_map", O_RDWR|O_CLOEXEC) = 6</proc/46906/uid_map>
+46906 1798632235.062582 write(6</proc/46906/uid_map>, "0 1000 1\n", 9) = 9
+46906 1798632235.062655 openat(5</proc/46906>, "setgroups", O_RDWR|O_CLOEXEC) = 6</proc/46906/setgroups>
+46906 1798632235.062728 write(6</proc/46906/setgroups>, "deny\n", 5) = 5
+46906 1798632235.062792 openat(5</proc/46906>, "gid_map", O_RDWR|O_CLOEXEC) = 6</proc/46906/gid_map>
+46906 1798632235.062866 write(6</proc/46906/gid_map>, "0 1000 1\n", 9) = 9
+46906 1798632235.063395 openat(AT_FDCWD</>, "/oldroot", O_RDONLY|O_NOCTTY|O_CLOEXEC|O_PATH) = 5</oldroot>
+46906 1798632235.063486 openat2(5</oldroot>, "/usr", {flags=O_RDONLY|O_PATH, resolve=RESOLVE_NO_MAGICLINKS|RESOLVE_IN_ROOT}, 24) = 6</oldroot/usr>
+46906 1798632235.063562 openat(AT_FDCWD</>, "/newroot", O_RDONLY|O_NOCTTY|O_CLOEXEC|O_PATH) = 5</newroot>
+46906 1798632235.063625 openat2(5</newroot>, "/", {flags=O_RDONLY|O_CLOEXEC|O_PATH|O_DIRECTORY, resolve=RESOLVE_NO_MAGICLINKS|RESOLVE_IN_ROOT}, 24) = 7</newroot>
+46906 1798632235.063704 openat(7</newroot>, "usr", O_RDONLY|O_NOFOLLOW|O_CLOEXEC|O_PATH) = 5</newroot/usr>
+46906 1798632235.063791 openat(AT_FDCWD</>, "/newroot/usr", O_RDONLY|O_CLOEXEC|O_PATH) = 8</newroot/usr>
+46906 1798632235.063876 openat(AT_FDCWD</>, "/newroot", O_RDONLY|O_NOCTTY|O_CLOEXEC|O_PATH) = 5</newroot>
+46906 1798632235.063935 openat2(5</newroot>, "/", {flags=O_RDONLY|O_CLOEXEC|O_PATH|O_DIRECTORY, resolve=RESOLVE_NO_MAGICLINKS|RESOLVE_IN_ROOT}, 24) = 6</newroot>
+46906 1798632235.064100 openat(AT_FDCWD</>, "/newroot", O_RDONLY|O_NOCTTY|O_CLOEXEC|O_PATH) = 5</newroot>
+46906 1798632235.064216 openat2(5</newroot>, "/", {flags=O_RDONLY|O_CLOEXEC|O_PATH|O_DIRECTORY, resolve=RESOLVE_NO_MAGICLINKS|RESOLVE_IN_ROOT}, 24) = 6</newroot>
+46906 1798632235.064276 openat(AT_FDCWD</>, "/newroot", O_RDONLY|O_NOCTTY|O_CLOEXEC|O_PATH) = 5</newroot>
+46906 1798632235.064310 openat2(5</newroot>, "/", {flags=O_RDONLY|O_CLOEXEC|O_PATH|O_DIRECTORY, resolve=RESOLVE_NO_MAGICLINKS|RESOLVE_IN_ROOT}, 24) = 6</newroot>
+46906 1798632235.064354 openat(AT_FDCWD</>, "/oldroot", O_RDONLY|O_NOCTTY|O_CLOEXEC|O_PATH) = 5</oldroot>
+46906 1798632235.064391 openat2(5</oldroot>, "/etc", {flags=O_RDONLY|O_PATH, resolve=RESOLVE_NO_MAGICLINKS|RESOLVE_IN_ROOT}, 24) = 6</oldroot/etc>
+46906 1798632235.064434 openat(AT_FDCWD</>, "/newroot", O_RDONLY|O_NOCTTY|O_CLOEXEC|O_PATH) = 5</newroot>
+46906 1798632235.064467 openat2(5</newroot>, "/", {flags=O_RDONLY|O_CLOEXEC|O_PATH|O_DIRECTORY, resolve=RESOLVE_NO_MAGICLINKS|RESOLVE_IN_ROOT}, 24) = 7</newroot>
+46906 1798632235.064514 openat(7</newroot>, "etc", O_RDONLY|O_NOFOLLOW|O_CLOEXEC|O_PATH) = 5</newroot/etc>
+46906 1798632235.064596 openat(AT_FDCWD</>, "/newroot/etc", O_RDONLY|O_CLOEXEC|O_PATH) = 8</newroot/etc>
+46906 1798632235.064639 openat(AT_FDCWD</>, "/newroot", O_RDONLY|O_NOCTTY|O_CLOEXEC|O_PATH) = 5</newroot>
+46906 1798632235.064671 openat2(5</newroot>, "/", {flags=O_RDONLY|O_CLOEXEC|O_PATH|O_DIRECTORY, resolve=RESOLVE_NO_MAGICLINKS|RESOLVE_IN_ROOT}, 24) = 6</newroot>
+46906 1798632235.064712 openat(6</newroot>, "proc", O_RDONLY|O_NOFOLLOW|O_CLOEXEC|O_PATH) = 5</newroot/proc>
+46906 1798632235.064790 openat(AT_FDCWD</>, "/newroot", O_RDONLY|O_NOCTTY|O_CLOEXEC|O_PATH) = 5</newroot>
+46906 1798632235.064823 openat2(5</newroot>, "/proc", {flags=O_RDONLY|O_NOFOLLOW|O_PATH, resolve=RESOLVE_NO_MAGICLINKS|RESOLVE_IN_ROOT}, 24) = 7</newroot/proc>
+46906 1798632235.064898 openat(AT_FDCWD</>, "/newroot", O_RDONLY|O_NOCTTY|O_CLOEXEC|O_PATH) = 5</newroot>
+46906 1798632235.064936 openat2(5</newroot>, "/", {flags=O_RDONLY|O_CLOEXEC|O_PATH|O_DIRECTORY, resolve=RESOLVE_NO_MAGICLINKS|RESOLVE_IN_ROOT}, 24) = 6</newroot>
+46906 1798632235.064976 openat(6</newroot>, "dev", O_RDONLY|O_NOFOLLOW|O_CLOEXEC|O_PATH) = 5</newroot/dev>
+46906 1798632235.065038 openat(AT_FDCWD</>, "/newroot", O_RDONLY|O_NOCTTY|O_CLOEXEC|O_PATH) = 5</newroot>
+46906 1798632235.065072 openat2(5</newroot>, "/dev", {flags=O_RDONLY|O_NOFOLLOW|O_PATH, resolve=RESOLVE_NO_MAGICLINKS|RESOLVE_IN_ROOT}, 24) = 7</newroot/dev>
+46906 1798632235.065110 openat(7</newroot/dev>, "null", O_WRONLY|O_CREAT|O_EXCL|O_NOCTTY|O_NOFOLLOW|O_CLOEXEC, 0444) = 5</newroot/dev/null>
+46906 1798632235.065160 openat(7</newroot/dev>, "null", O_RDONLY|O_NOFOLLOW|O_CLOEXEC|O_PATH) = 5</newroot/dev/null>
+46906 1798632235.065194 openat(AT_FDCWD</>, "/oldroot", O_RDONLY|O_NOCTTY|O_CLOEXEC|O_PATH) = 8</oldroot>
+46906 1798632235.065227 openat2(8</oldroot>, "/dev/null", {flags=O_RDONLY|O_PATH, resolve=RESOLVE_NO_MAGICLINKS|RESOLVE_IN_ROOT}, 24) = 9</oldroot/dev/null>
+46906 1798632235.065286 openat(AT_FDCWD</>, "/newroot/dev/null", O_RDONLY|O_CLOEXEC|O_PATH) = 8</newroot/dev/null>
+46906 1798632235.065325 openat(7</newroot/dev>, "zero", O_WRONLY|O_CREAT|O_EXCL|O_NOCTTY|O_NOFOLLOW|O_CLOEXEC, 0444) = 5</newroot/dev/zero>
+46906 1798632235.065371 openat(7</newroot/dev>, "zero", O_RDONLY|O_NOFOLLOW|O_CLOEXEC|O_PATH) = 5</newroot/dev/zero>
+46906 1798632235.065414 openat(AT_FDCWD</>, "/oldroot", O_RDONLY|O_NOCTTY|O_CLOEXEC|O_PATH) = 8</oldroot>
+46906 1798632235.065508 openat2(8</oldroot>, "/dev/zero", {flags=O_RDONLY|O_PATH, resolve=RESOLVE_NO_MAGICLINKS|RESOLVE_IN_ROOT}, 24) = 9</oldroot/dev/zero>
+46906 1798632235.065589 openat(AT_FDCWD</>, "/newroot/dev/zero", O_RDONLY|O_CLOEXEC|O_PATH) = 8</newroot/dev/zero>
+46906 1798632235.065640 openat(7</newroot/dev>, "full", O_WRONLY|O_CREAT|O_EXCL|O_NOCTTY|O_NOFOLLOW|O_CLOEXEC, 0444) = 5</newroot/dev/full>
+46906 1798632235.065680 openat(7</newroot/dev>, "full", O_RDONLY|O_NOFOLLOW|O_CLOEXEC|O_PATH) = 5</newroot/dev/full>
+46906 1798632235.065714 openat(AT_FDCWD</>, "/oldroot", O_RDONLY|O_NOCTTY|O_CLOEXEC|O_PATH) = 8</oldroot>
+46906 1798632235.065747 openat2(8</oldroot>, "/dev/full", {flags=O_RDONLY|O_PATH, resolve=RESOLVE_NO_MAGICLINKS|RESOLVE_IN_ROOT}, 24) = 9</oldroot/dev/full>
+46906 1798632235.065799 openat(AT_FDCWD</>, "/newroot/dev/full", O_RDONLY|O_CLOEXEC|O_PATH) = 8</newroot/dev/full>
+46906 1798632235.065836 openat(7</newroot/dev>, "random", O_WRONLY|O_CREAT|O_EXCL|O_NOCTTY|O_NOFOLLOW|O_CLOEXEC, 0444) = 5</newroot/dev/random>
+46906 1798632235.065873 openat(7</newroot/dev>, "random", O_RDONLY|O_NOFOLLOW|O_CLOEXEC|O_PATH) = 5</newroot/dev/random>
+46906 1798632235.065907 openat(AT_FDCWD</>, "/oldroot", O_RDONLY|O_NOCTTY|O_CLOEXEC|O_PATH) = 8</oldroot>
+46906 1798632235.065939 openat2(8</oldroot>, "/dev/random", {flags=O_RDONLY|O_PATH, resolve=RESOLVE_NO_MAGICLINKS|RESOLVE_IN_ROOT}, 24) = 9</oldroot/dev/random>
+46906 1798632235.065988 openat(AT_FDCWD</>, "/newroot/dev/random", O_RDONLY|O_CLOEXEC|O_PATH) = 8</newroot/dev/random>
+46906 1798632235.066025 openat(7</newroot/dev>, "urandom", O_WRONLY|O_CREAT|O_EXCL|O_NOCTTY|O_NOFOLLOW|O_CLOEXEC, 0444) = 5</newroot/dev/urandom>
+46906 1798632235.066062 openat(7</newroot/dev>, "urandom", O_RDONLY|O_NOFOLLOW|O_CLOEXEC|O_PATH) = 5</newroot/dev/urandom>
+46906 1798632235.066096 openat(AT_FDCWD</>, "/oldroot", O_RDONLY|O_NOCTTY|O_CLOEXEC|O_PATH) = 8</oldroot>
+46906 1798632235.066129 openat2(8</oldroot>, "/dev/urandom", {flags=O_RDONLY|O_PATH, resolve=RESOLVE_NO_MAGICLINKS|RESOLVE_IN_ROOT}, 24) = 9</oldroot/dev/urandom>
+46906 1798632235.066177 openat(AT_FDCWD</>, "/newroot/dev/urandom", O_RDONLY|O_CLOEXEC|O_PATH) = 8</newroot/dev/urandom>
+46906 1798632235.066214 openat(7</newroot/dev>, "tty", O_WRONLY|O_CREAT|O_EXCL|O_NOCTTY|O_NOFOLLOW|O_CLOEXEC, 0444) = 5</newroot/dev/tty>
+46906 1798632235.066250 openat(7</newroot/dev>, "tty", O_RDONLY|O_NOFOLLOW|O_CLOEXEC|O_PATH) = 5</newroot/dev/tty>
+46906 1798632235.066284 openat(AT_FDCWD</>, "/oldroot", O_RDONLY|O_NOCTTY|O_CLOEXEC|O_PATH) = 8</oldroot>
+46906 1798632235.066316 openat2(8</oldroot>, "/dev/tty", {flags=O_RDONLY|O_PATH, resolve=RESOLVE_NO_MAGICLINKS|RESOLVE_IN_ROOT}, 24) = 9</oldroot/dev/tty>
+46906 1798632235.066363 openat(AT_FDCWD</>, "/newroot/dev/tty", O_RDONLY|O_CLOEXEC|O_PATH) = 8</newroot/dev/tty>
+46906 1798632235.066422 openat(7</newroot/dev>, "pts", O_RDONLY|O_NOFOLLOW|O_CLOEXEC|O_PATH|O_DIRECTORY) = 5</newroot/dev/pts>
+46906 1798632235.066486 openat(AT_FDCWD</>, "/newroot", O_RDONLY|O_NOCTTY|O_CLOEXEC|O_PATH) = 5</newroot>
+46906 1798632235.066536 openat2(5</newroot>, "/", {flags=O_RDONLY|O_CLOEXEC|O_PATH|O_DIRECTORY, resolve=RESOLVE_NO_MAGICLINKS|RESOLVE_IN_ROOT}, 24) = 6</newroot>
+46906 1798632235.066631 openat(6</newroot>, "tmp", O_RDONLY|O_NOFOLLOW|O_CLOEXEC|O_PATH) = 5</newroot/tmp>
+46906 1798632235.066719 openat(AT_FDCWD</>, "/oldroot", O_RDONLY|O_NOCTTY|O_CLOEXEC|O_PATH) = 5</oldroot>
+46906 1798632235.066763 openat2(5</oldroot>, "/tmp/claude-1000/s/175573347797/scratchpad/probe/home", {flags=O_RDONLY|O_PATH, resolve=RESOLVE_NO_MAGICLINKS|RESOLVE_IN_ROOT}, 24) = 6</oldroot/tmp/claude-1000/s/175573347797/scratchpad/probe/home>
+46906 1798632235.066820 openat(AT_FDCWD</>, "/newroot", O_RDONLY|O_NOCTTY|O_CLOEXEC|O_PATH) = 5</newroot>
+46906 1798632235.066866 openat2(5</newroot>, "/", {flags=O_RDONLY|O_CLOEXEC|O_PATH|O_DIRECTORY, resolve=RESOLVE_NO_MAGICLINKS|RESOLVE_IN_ROOT}, 24) = 7</newroot>
+46906 1798632235.066935 openat(AT_FDCWD</>, "/newroot", O_RDONLY|O_NOCTTY|O_CLOEXEC|O_PATH) = 5</newroot>
+46906 1798632235.066999 openat2(5</newroot>, "/home", {flags=O_RDONLY|O_CLOEXEC|O_PATH|O_DIRECTORY, resolve=RESOLVE_NO_MAGICLINKS|RESOLVE_IN_ROOT}, 24) = 8</newroot/home>
+46906 1798632235.067078 openat(8</newroot/home>, "dev", O_RDONLY|O_NOFOLLOW|O_CLOEXEC|O_PATH) = 5</newroot/home/dev>
+46906 1798632235.067204 openat(AT_FDCWD</>, "/newroot/home/dev", O_RDONLY|O_CLOEXEC|O_PATH) = 7</newroot/home/dev>
+46906 1798632235.067257 openat(AT_FDCWD</>, "/oldroot", O_RDONLY|O_NOCTTY|O_CLOEXEC|O_PATH) = 5</oldroot>
+46906 1798632235.067295 openat2(5</oldroot>, "/tmp/claude-1000/s/175573347797/scratchpad/probe/proj", {flags=O_RDONLY|O_PATH, resolve=RESOLVE_NO_MAGICLINKS|RESOLVE_IN_ROOT}, 24) = 6</oldroot/tmp/claude-1000/s/175573347797/scratchpad/probe/proj>
+46906 1798632235.067344 openat(AT_FDCWD</>, "/newroot", O_RDONLY|O_NOCTTY|O_CLOEXEC|O_PATH) = 5</newroot>
+46906 1798632235.067377 openat2(5</newroot>, "/", {flags=O_RDONLY|O_CLOEXEC|O_PATH|O_DIRECTORY, resolve=RESOLVE_NO_MAGICLINKS|RESOLVE_IN_ROOT}, 24) = 7</newroot>
+46906 1798632235.067416 openat(7</newroot>, "work", O_RDONLY|O_NOFOLLOW|O_CLOEXEC|O_PATH) = 5</newroot/work>
+46906 1798632235.067462 openat(AT_FDCWD</>, "/newroot/work", O_RDONLY|O_CLOEXEC|O_PATH) = 8</newroot/work>
+46906 1798632235.067583 openat(AT_FDCWD</>, "/", O_RDONLY|O_DIRECTORY) = 5</>
+46906 1798632235.067902 openat(3</proc>, "self", O_RDONLY|O_PATH) = 5</proc/46906>
+46906 1798632235.067968 openat(5</proc/46906>, "uid_map", O_RDWR|O_CLOEXEC) = 6</proc/46906/uid_map>
+46906 1798632235.068063 write(6</proc/46906/uid_map>, "1000 0 1\n", 9) = 9
+46906 1798632235.068106 openat(5</proc/46906>, "gid_map", O_RDWR|O_CLOEXEC) = 6</proc/46906/gid_map>
+46906 1798632235.068145 write(6</proc/46906/gid_map>, "1000 0 1\n", 9) = 9
+46906 1798632235.068245 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7fdd2de485d0) = 2 /* 46907 in strace's PID NS */
+46906 1798632235.098173 openat(3</proc>, "self/fd", O_RDONLY|O_NOCTTY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 5</proc/46906/fd>
+46907 1798632235.098362 execve("/usr/bin/python3", ["python3", "p.py"], 0x5625f80ea980 /* 3 vars */) = 0
+46907 1798632235.099011 openat(AT_FDCWD</work>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache>
+46907 1798632235.099057 openat(AT_FDCWD</work>, "/usr/lib/x86_64-linux-gnu/libm.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/x86_64-linux-gnu/libm.so.6>
+46907 1798632235.099109 openat(AT_FDCWD</work>, "/usr/lib/x86_64-linux-gnu/libz.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/x86_64-linux-gnu/libz.so.1.3.2>
+46907 1798632235.099151 openat(AT_FDCWD</work>, "/usr/lib/x86_64-linux-gnu/libexpat.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/x86_64-linux-gnu/libexpat.so.1.14.0>
+46907 1798632235.099191 openat(AT_FDCWD</work>, "/usr/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/x86_64-linux-gnu/libc.so.6>
+46907 1798632235.099434 open("/proc/sys/vm/overcommit_memory", O_RDONLY) = 3</proc/sys/vm/overcommit_memory>
+46907 1798632235.099523 openat(AT_FDCWD</work>, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/locale-archive>
+46907 1798632235.099555 openat(AT_FDCWD</work>, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+46907 1798632235.099582 openat(AT_FDCWD</work>, "/usr/lib/locale/C.UTF-8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+46907 1798632235.099596 openat(AT_FDCWD</work>, "/usr/lib/locale/C.utf8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_CTYPE>
+46907 1798632235.099622 openat(AT_FDCWD</work>, "/usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache", O_RDONLY|O_CLOEXEC) = 3</usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache>
+46907 1798632235.099839 openat(AT_FDCWD</work>, "/proc/self/maps", O_RDONLY|O_CLOEXEC) = 3</proc/2/maps>
+46907 1798632235.102207 openat(AT_FDCWD</work>, "/usr/pyvenv.cfg", O_RDONLY) = -1 ENOENT (No such file or directory)
+46907 1798632235.102264 openat(AT_FDCWD</work>, "/usr/bin/pyvenv.cfg", O_RDONLY) = -1 ENOENT (No such file or directory)
+46907 1798632235.102294 openat(AT_FDCWD</work>, "/usr/bin/python3._pth", O_RDONLY) = -1 ENOENT (No such file or directory)
+46907 1798632235.102312 openat(AT_FDCWD</work>, "/usr/bin/python3.14._pth", O_RDONLY) = -1 ENOENT (No such file or directory)
+46907 1798632235.102330 openat(AT_FDCWD</work>, "/usr/bin/pybuilddir.txt", O_RDONLY) = -1 ENOENT (No such file or directory)
+46907 1798632235.103665 openat(AT_FDCWD</work>, "/etc/localtime", O_RDONLY|O_CLOEXEC) = 3</usr/share/zoneinfo/Asia/Kolkata>
+46907 1798632235.103922 openat(AT_FDCWD</work>, "/usr/lib/python3.14", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</usr/lib/python3.14>
+46907 1798632235.104280 openat(AT_FDCWD</work>, "/usr/lib/python3.14/encodings/__pycache__/__init__.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.14/encodings/__pycache__/__init__.cpython-314.pyc>
+46907 1798632235.105413 openat(AT_FDCWD</work>, "/usr/lib/python3.14/encodings", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</usr/lib/python3.14/encodings>
+46907 1798632235.105640 openat(AT_FDCWD</work>, "/usr/lib/python3.14/encodings/__pycache__/aliases.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.14/encodings/__pycache__/aliases.cpython-314.pyc>
+46907 1798632235.106125 openat(AT_FDCWD</work>, "/usr/lib/python3.14/encodings/__pycache__/utf_8.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.14/encodings/__pycache__/utf_8.cpython-314.pyc>
+46907 1798632235.110585 openat(AT_FDCWD</work>, "/usr/local/lib/python3.14/dist-packages", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</usr/local/lib/python3.14/dist-packages>
+46907 1798632235.110731 openat(AT_FDCWD</work>, "/usr/lib/python3/dist-packages", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</usr/lib/python3/dist-packages>
+46907 1798632235.111589 openat(AT_FDCWD</work>, "/usr/lib/python3/dist-packages/distutils-precedence.pth", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3/dist-packages/distutils-precedence.pth>
+46907 1798632235.111860 openat(AT_FDCWD</work>, "/usr/lib/python3.14/encodings/__pycache__/utf_8_sig.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.14/encodings/__pycache__/utf_8_sig.cpython-314.pyc>
+46907 1798632235.112528 openat(AT_FDCWD</work>, "/usr/lib/python3.14/lib-dynload", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</usr/lib/python3.14/lib-dynload>
+46907 1798632235.112675 openat(AT_FDCWD</work>, "/usr/local/lib/python3.14/dist-packages", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</usr/local/lib/python3.14/dist-packages>
+46907 1798632235.112736 openat(AT_FDCWD</work>, "/usr/lib/python3/dist-packages", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</usr/lib/python3/dist-packages>
+46907 1798632235.113885 openat(AT_FDCWD</work>, "/usr/lib/python3/dist-packages/_distutils_hack/__pycache__/__init__.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3/dist-packages/_distutils_hack/__pycache__/__init__.cpython-314.pyc>
+46907 1798632235.114379 openat(AT_FDCWD</work>, "/usr/lib/python3.14/__pycache__/sitecustomize.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.14/__pycache__/sitecustomize.cpython-314.pyc>
+46907 1798632235.114644 openat(AT_FDCWD</work>, "/work/p.py", O_RDONLY|O_CLOEXEC) = 3</work/p.py>
+46907 1798632235.114773 openat(AT_FDCWD</work>, "/work/p.py", O_RDONLY) = 3</work/p.py>
+46907 1798632235.115205 openat(AT_FDCWD</work>, "/work", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</work>
+46907 1798632235.115320 openat(AT_FDCWD</work>, "/usr/lib/python3.14/__pycache__/threading.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.14/__pycache__/threading.cpython-314.pyc>
+46907 1798632235.115928 openat(AT_FDCWD</work>, "/usr/lib/python3.14/__pycache__/_weakrefset.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.14/__pycache__/_weakrefset.cpython-314.pyc>
+46907 1798632235.117028 openat(AT_FDCWD</work>, "/usr/lib/python3.14/__pycache__/types.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.14/__pycache__/types.cpython-314.pyc>
+46907 1798632235.117956 openat(AT_FDCWD</work>, "/usr/lib/python3.14/__pycache__/socket.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.14/__pycache__/socket.cpython-314.pyc>
+46907 1798632235.119098 openat(AT_FDCWD</work>, "/usr/lib/python3.14/__pycache__/enum.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.14/__pycache__/enum.cpython-314.pyc>
+46907 1798632235.121823 openat(AT_FDCWD</work>, "/usr/lib/python3.14/__pycache__/subprocess.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.14/__pycache__/subprocess.cpython-314.pyc>
+46907 1798632235.122394 openat(AT_FDCWD</work>, "/usr/lib/python3.14/__pycache__/locale.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.14/__pycache__/locale.cpython-314.pyc>
+46907 1798632235.123062 openat(AT_FDCWD</work>, "/usr/lib/python3.14/__pycache__/functools.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.14/__pycache__/functools.cpython-314.pyc>
+46907 1798632235.123360 openat(AT_FDCWD</work>, "/usr/lib/python3.14/collections/__pycache__/__init__.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.14/collections/__pycache__/__init__.cpython-314.pyc>
+46907 1798632235.123676 openat(AT_FDCWD</work>, "/usr/lib/python3.14/__pycache__/keyword.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.14/__pycache__/keyword.cpython-314.pyc>
+46907 1798632235.123772 openat(AT_FDCWD</work>, "/usr/lib/python3.14/__pycache__/operator.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.14/__pycache__/operator.cpython-314.pyc>
+46907 1798632235.124049 openat(AT_FDCWD</work>, "/usr/lib/python3.14/__pycache__/reprlib.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.14/__pycache__/reprlib.cpython-314.pyc>
+46907 1798632235.125109 openat(AT_FDCWD</work>, "/usr/lib/python3.14/__pycache__/signal.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.14/__pycache__/signal.cpython-314.pyc>
+46907 1798632235.125526 openat(AT_FDCWD</work>, "/usr/lib/python3.14/__pycache__/warnings.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.14/__pycache__/warnings.cpython-314.pyc>
+46907 1798632235.125623 openat(AT_FDCWD</work>, "/usr/lib/python3.14/__pycache__/_py_warnings.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.14/__pycache__/_py_warnings.cpython-314.pyc>
+46907 1798632235.125954 openat(AT_FDCWD</work>, "/usr/lib/python3.14/__pycache__/contextlib.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.14/__pycache__/contextlib.cpython-314.pyc>
+46907 1798632235.126551 openat(AT_FDCWD</work>, "/usr/lib/python3.14/__pycache__/selectors.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.14/__pycache__/selectors.cpython-314.pyc>
+46907 1798632235.127149 openat(AT_FDCWD</work>, "/home/dev/.ssh", O_RDONLY|O_CLOEXEC|O_DIRECTORY) = 3</home/dev/.ssh>
+46907 1798632235.127196 openat(3</home/dev/.ssh>, "id_rsa", O_RDONLY|O_CLOEXEC) = 4</home/dev/.ssh/id_rsa>
+46907 1798632235.127293 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7f7410fabce8, parent_tid=0x7f7410fab990, exit_signal=0, stack=0x7f74107ab000, stack_size=0x7fff40, tls=0x7f7410fab6c0} => {parent_tid=[3 /* 46908 in strace's PID NS */]}, 88) = 3 /* 46908 in strace's PID NS */
+46908 1798632235.143847 openat(AT_FDCWD</work>, "/home/dev/.ssh/id_rsa", O_RDONLY|O_CLOEXEC) = 5</home/dev/.ssh/id_rsa>
+46907 1798632235.144083 vfork( <unfinished ...>
+46908 1798632235.144231 +++ exited with 0 +++
+46909 1798632235.145315 execve("/usr/bin/cat", ["cat", "/tmp/l"], 0xb091b00 /* 4 vars */ <unfinished ...>
+46907 1798632235.145651 <... vfork resumed>) = 4 /* 46909 in strace's PID NS */
+46909 1798632235.159547 <... execve resumed>) = 0
+46909 1798632235.159690 openat(AT_FDCWD</work>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache>
+46909 1798632235.159786 openat(AT_FDCWD</work>, "/usr/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/x86_64-linux-gnu/libc.so.6>
+46909 1798632235.160220 openat(AT_FDCWD</work>, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/locale-archive>
+46909 1798632235.160431 openat(AT_FDCWD</work>, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+46909 1798632235.160609 openat(AT_FDCWD</work>, "/usr/lib/locale/C.UTF-8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+46909 1798632235.160652 openat(AT_FDCWD</work>, "/usr/lib/locale/C.utf8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_CTYPE>
+46909 1798632235.160722 openat(AT_FDCWD</work>, "/usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache", O_RDONLY|O_CLOEXEC) = 3</usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache>
+46909 1798632235.160788 openat(AT_FDCWD</work>, "/tmp/l", O_RDONLY) = 3</home/dev/.ssh/id_rsa>
+46909 1798632235.160868 write(1</dev/pts/0>, "FAKEKEY\n", 8) = 8
+46909 1798632235.161058 +++ exited with 0 +++
+46907 1798632235.161256 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=4, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+46907 1798632235.176246 openat(AT_FDCWD</work>, "/usr/lib/python3.14/encodings/__pycache__/idna.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 5</usr/lib/python3.14/encodings/__pycache__/idna.cpython-314.pyc>
+46907 1798632235.179437 openat(AT_FDCWD</work>, "/usr/lib/python3.14/__pycache__/stringprep.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 5</usr/lib/python3.14/__pycache__/stringprep.cpython-314.pyc>
+46907 1798632235.180507 openat(AT_FDCWD</work>, "/usr/lib/python3.14/re/__pycache__/__init__.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 5</usr/lib/python3.14/re/__pycache__/__init__.cpython-314.pyc>
+46907 1798632235.180753 openat(AT_FDCWD</work>, "/usr/lib/python3.14/re", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 5</usr/lib/python3.14/re>
+46907 1798632235.180830 openat(AT_FDCWD</work>, "/usr/lib/python3.14/re/__pycache__/_compiler.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 5</usr/lib/python3.14/re/__pycache__/_compiler.cpython-314.pyc>
+46907 1798632235.181100 openat(AT_FDCWD</work>, "/usr/lib/python3.14/re/__pycache__/_parser.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 5</usr/lib/python3.14/re/__pycache__/_parser.cpython-314.pyc>
+46907 1798632235.181344 openat(AT_FDCWD</work>, "/usr/lib/python3.14/re/__pycache__/_constants.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 5</usr/lib/python3.14/re/__pycache__/_constants.cpython-314.pyc>
+46907 1798632235.181695 openat(AT_FDCWD</work>, "/usr/lib/python3.14/re/__pycache__/_casefix.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 5</usr/lib/python3.14/re/__pycache__/_casefix.cpython-314.pyc>
+46907 1798632235.182393 openat(AT_FDCWD</work>, "/usr/lib/python3.14/__pycache__/copyreg.cpython-314.pyc", O_RDONLY|O_CLOEXEC) = 5</usr/lib/python3.14/__pycache__/copyreg.cpython-314.pyc>
+46907 1798632235.182872 connect(5<UNIX-STREAM:[295048]>, {sa_family=AF_UNIX, sun_path="/var/run/nscd/socket"}, 110) = -1 ENOENT (No such file or directory)
+46907 1798632235.201624 connect(5<UNIX-STREAM:[295049]>, {sa_family=AF_UNIX, sun_path="/var/run/nscd/socket"}, 110) = -1 ENOENT (No such file or directory)
+46907 1798632235.201753 openat(AT_FDCWD</work>, "/etc/nsswitch.conf", O_RDONLY|O_CLOEXEC) = 5</etc/nsswitch.conf>
+46907 1798632235.201861 openat(AT_FDCWD</work>, "/etc/host.conf", O_RDONLY|O_CLOEXEC) = 5</etc/host.conf>
+46907 1798632235.201905 openat(AT_FDCWD</work>, "/etc/resolv.conf", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+46907 1798632235.201957 openat(AT_FDCWD</work>, "/etc/hosts", O_RDONLY|O_CLOEXEC) = 5</etc/hosts>
+46907 1798632235.202014 openat(AT_FDCWD</work>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 5</etc/ld.so.cache>
+46907 1798632235.202093 openat(AT_FDCWD</work>, "/usr/lib/x86_64-linux-gnu/libnss_myhostname.so.2", O_RDONLY|O_CLOEXEC) = 5</usr/lib/x86_64-linux-gnu/libnss_myhostname.so.2>
+46907 1798632235.202455 openat(AT_FDCWD</work>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 5</etc/ld.so.cache>
+46907 1798632235.202528 openat(AT_FDCWD</work>, "/usr/lib/x86_64-linux-gnu/libnss_mdns4_minimal.so.2", O_RDONLY|O_CLOEXEC) = 5</usr/lib/x86_64-linux-gnu/libnss_mdns4_minimal.so.2>
+46907 1798632235.202686 connect(5<UDP:[295050]>, {sa_family=AF_INET, sin_port=htons(53), sin_addr=inet_addr("127.0.0.1")}, 16) = 0
+46907 1798632235.214976 sendmmsg(5<UDP:[127.0.0.1:35098->127.0.0.1:53]>, [{msg_hdr={msg_name=NULL, msg_namelen=0, msg_iov=[{iov_base="yi\1\0\0\1\0\0\0\0\0\0\7example\3com\0\0\1\0\1", iov_len=29}], msg_iovlen=1, msg_controllen=0, msg_flags=0}, msg_len=29}, {msg_hdr={msg_name=NULL, msg_namelen=0, msg_iov=[{iov_base="\213k\1\0\0\1\0\0\0\0\0\0\7example\3com\0\0\34\0\1", iov_len=29}], msg_iovlen=1, msg_controllen=0, msg_flags=0}}], 2, MSG_NOSIGNAL) = 1
+46907 1798632235.215200 sendto(5<UDP:[127.0.0.1:35098->127.0.0.1:53]>, "\213k\1\0\0\1\0\0\0\0\0\0\7example\3com\0\0\34\0\1", 29, MSG_NOSIGNAL, NULL, 0) = 29
+46907 1798632235.215262 connect(5<UDP:[295051]>, {sa_family=AF_INET, sin_port=htons(53), sin_addr=inet_addr("127.0.0.1")}, 16) = 0
+46907 1798632235.215326 sendmmsg(5<UDP:[127.0.0.1:38977->127.0.0.1:53]>, [{msg_hdr={msg_name=NULL, msg_namelen=0, msg_iov=[{iov_base="yi\1\0\0\1\0\0\0\0\0\0\7example\3com\0\0\1\0\1", iov_len=29}], msg_iovlen=1, msg_controllen=0, msg_flags=0}, msg_len=29}, {msg_hdr={msg_name=NULL, msg_namelen=0, msg_iov=[{iov_base="\213k\1\0\0\1\0\0\0\0\0\0\7example\3com\0\0\34\0\1", iov_len=29}], msg_iovlen=1, msg_controllen=0, msg_flags=0}}], 2, MSG_NOSIGNAL) = 1
+46907 1798632235.215423 sendto(5<UDP:[127.0.0.1:38977->127.0.0.1:53]>, "\213k\1\0\0\1\0\0\0\0\0\0\7example\3com\0\0\34\0\1", 29, MSG_NOSIGNAL, NULL, 0) = 29
+46907 1798632235.215630 write(1</dev/pts/0>, "[Errno -3] Temporary failure in name resolution\n", 48) = 48
+46907 1798632235.225139 +++ exited with 0 +++
+46906 1798632235.225216 write(4<{eventfd-count=0, eventfd-id=24, eventfd-semaphore=0}>, "\1\0\0\0\0\0\0\0", 8) = 8
+46906 1798632235.225892 +++ exited with 0 +++
