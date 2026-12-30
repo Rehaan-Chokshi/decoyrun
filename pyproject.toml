@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "decoyrun"
+description = "Run an install command among decoy credentials and see what it steals"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Abhinav Tiwary" }]
+keywords = ["security", "supply-chain", "sandbox", "honeytoken", "npm", "pip"]
+classifiers = ["Environment :: Console", "Operating System :: POSIX :: Linux", "Topic :: Security"]
+dynamic = ["version"]
+
+[project.urls]
+Source = "https://github.com/Saber386/decoyrun"
+
+[project.scripts]
+decoyrun = "decoyrun.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "decoyrun.__version__" }
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+ignore = ["SIM905"]  # a split string is easier to read than forty quoted names
